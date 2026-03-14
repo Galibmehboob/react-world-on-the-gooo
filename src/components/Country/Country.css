@@ -1,0 +1,22 @@
+.country {
+    border: 2px solid salmon;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.countryBtn {
+    display: flex;
+    gap: 10px;
+}
+
+.country>div>button {
+    padding: 8px;
+    border-radius: 5px;
+
+}
+
+.country-visited {
+    background-color: lightgreen;
+}
